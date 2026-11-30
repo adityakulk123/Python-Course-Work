@@ -1,0 +1,51 @@
+#Data Abstraction in Python
+#Data Abstraction is an OOP concept that hides the internal implementation details and shows only the essential functionality to the user.
+
+from abc import ABC,abstractmethod
+
+class phonepay(ABC):
+    def input(self):
+        print("scan QR/ mobile number you need give")
+    def amount(self):
+        print("enter the amount")
+    def pin(self):
+        print("enter the pin")
+    @abstractmethod
+    def transaction(self):
+        pass
+    def status(self):
+        print("transaction is successful")
+
+
+class SBI(phonepay):
+    def transaction(self):
+        print("Transaction through SBI")
+
+class HDFC(phonepay):
+    def transaction(self):
+        print("Transaction through HDFC")
+
+class UNION(phonepay):
+    def transaction(self):
+        print("Transaction through UNION")
+
+user1=SBI()
+user1.input()
+user1.amount()
+user1.pin()
+user1.transaction()
+user1.status()
+
+user2=HDFC()
+user2.input()
+user2.amount()
+user2.pin()
+user2.transaction()
+user2.status()
+
+user3=UNION()
+user3.input()
+user3.amount()
+user3.pin()
+user3.transaction()
+user3.status()

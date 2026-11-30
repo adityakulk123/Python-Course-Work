@@ -671,3 +671,14 @@ Imagine you are creating a class for employees. Every employee has a different n
 
 Without a constructor, you might have to assign values separately after creating each object.
 
+=======================================================================================
+
+Inheritance in Python
+Definition
+Inheritance is an OOP concept in which one class (child class) acquires the properties and methods of another class (parent class). It helps in code reusability and avoids writing the same code again.
+Types of Inheritance
+1. Single Inheritance – One child class inherits from one parent class.
+2. Multiple Inheritance – One child class inherits from two or more parent classes.
+3. Multilevel Inheritance – A child class inherits from a parent class, and another class inherits from that child class.
+4. Hierarchical Inheritance – Multiple child classes inherit from the same parent class.
+5. Hybrid Inheritance – A combination of two or more types of inheritance.
